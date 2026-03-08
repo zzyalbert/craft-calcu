@@ -1,0 +1,10 @@
+{
+  "name": "gongyi-calcu-h5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "工艺计算助手（H5版，Node.js静态服务）",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
+
